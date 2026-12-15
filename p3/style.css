@@ -16,3 +16,5 @@ body{font-size:14px}.p1{padding:5px}body[class] header{gap:8px;padding:10px 3%}b
 
 .preface{margin-bottom:28px}.jobs h2{font-size:clamp(24px,2vw,38px)}.copy p{letter-spacing:.055em;text-wrap:pretty}.p3 .copy em{font-size:3.75vw}.p3 h1{font-size:1.95vw}.p3 .hero figure:after{background:linear-gradient(24deg,#e0fbd7 18%,transparent 48%)}
 @media(max-width:780px){.copy p{max-width:24em}.p3 .copy em{font-size:7vw}.p3.index h1{font-size:4vw}.p5.index h1{font-size:7.5vw}.p5 .copy em{font-size:10px}.p3 .copy p{max-width:20em}}
+
+@media(min-width:1151px){.p3.index .hero{padding-bottom:5.5vw}.p3.index .copy p{margin-top:14px}}

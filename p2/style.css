@@ -17,3 +17,16 @@ body{font-size:14px}.p1{padding:5px}body[class] header{gap:8px;padding:10px 3%}b
 
 .preface{margin-bottom:28px}.jobs h2{font-size:clamp(24px,2vw,38px)}.copy p{letter-spacing:.055em;text-wrap:pretty}
 @media(max-width:780px){.copy p{max-width:24em}.p3 .copy em{font-size:7vw}.p3.index h1{font-size:4vw}.p5.index h1{font-size:7.5vw}.p5 .copy em{font-size:10px}.p3 .copy p{max-width:20em}}
+
+/* 採用情報の追加部分（2026-12-18） */
+.rc-photo{position:relative;margin:28px 0 8px}
+.rc-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.paper .rc-h{font-size:20px;margin:44px 0 16px;padding-left:12px;border-left:4px solid currentColor;line-height:1.5}
+.paper p{line-height:1.9;margin:0 0 12px}
+.rc-points{margin:0}
+.rc-points dt{font-weight:700;margin:22px 0 6px;font-size:16px}
+.rc-points dt:before{content:"■ "}
+.rc-points dd{margin:0;line-height:1.9}
+.rc-note{font-size:13px;opacity:.8;margin-top:10px}
+.rc-list{margin:0 0 12px;padding-left:1.3em;line-height:1.9}
+.rc-flownote{margin-top:22px;line-height:1.9}

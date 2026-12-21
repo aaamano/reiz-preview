@@ -1327,13 +1327,13 @@ body.vb .scene-cards.vb-editorial .scene-card:first-child .card-txt{
     margin:12px 12px 0 auto;
   }
   .hero{
-    min-height:740px;
-    justify-content:flex-end;
-    padding:210px 6% 30px;
-    gap:26px;
+    min-height:700px;
+    justify-content:space-between;
+    padding:190px 6% 26px;
+    gap:36px;
   }
   body.va .hero>figure:after,body.vb .hero>figure:after{
-    background:linear-gradient(180deg,rgba(10,28,60,.16) 0%,rgba(10,28,60,.46) 44%,rgba(10,28,60,.82) 100%);
+    background:linear-gradient(180deg,rgba(10,28,60,.18) 0%,rgba(10,28,60,.52) 38%,rgba(10,28,60,.78) 100%);
   }
   .banner{padding:116px 6% 44px}
 }
@@ -1357,16 +1357,31 @@ body.vb .scene-cards.vb-editorial .scene-card:first-child .card-txt{
     border-radius:11px;
   }
   .hero{
-    min-height:740px;
-    justify-content:flex-end;
-    padding:230px 5.5% 26px;
+    min-height:700px;
+    justify-content:space-between;
+    padding:196px 5.5% 24px;
     border-radius:16px;
-    gap:24px;
+    gap:36px;
   }
-  .hero .copy em{font-size:10.5px;letter-spacing:.14em;margin-bottom:12px}
-  .hero h1,body.vb .hero h1{font-size:clamp(22px,5.8vw,27px);line-height:1.46;letter-spacing:.03em}
-  .hero-actions{flex-direction:column;gap:10px;margin-top:22px}
-  .hero-actions .btn{width:100%;height:48px}
+  .hero .copy em{font-size:10.5px;letter-spacing:.14em;margin-bottom:10px}
+  .hero h1,body.vb .hero h1{font-size:clamp(22px,5.8vw,27px);line-height:1.45;letter-spacing:.03em}
+  .hero-actions{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:18px;
+  }
+  .hero-actions .btn{
+    width:100%;
+    min-width:0;
+    height:44px;
+    padding:0 12px;
+    gap:6px;
+    font-size:12.5px;
+    letter-spacing:.01em;
+    white-space:nowrap;
+  }
+  .hero-actions .btn b{font-size:14px}
   .hero-brand-card{padding:12px 14px;gap:12px}
   .hero-brand-card .card-logo{height:46px}
   .hero-brand-card strong{font-size:13.5px}

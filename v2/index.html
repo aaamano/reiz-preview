@@ -118,7 +118,6 @@ h2{font-size:clamp(20px,2vw,26px);color:#0f2347;margin:44px 0 14px;padding-left:
       <div class="sim-center">
         <div style="font:700 11px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.2em;opacity:.9;margin-bottom:12px">REIZ　/　ELEVATOR RENOVATION &amp; RECRUIT</div>
         <h3 id="simH3">扉の向こうに、<br>自分の目指す階がある。</h3>
-        <p id="simSub">未経験から始める、エレベーターのリフォーム。経験があっても、なくても、ここから始まる新しい日常。</p>
       </div>
       <div class="sim-bottom">
         <div class="sim-mini">
@@ -140,14 +139,12 @@ h2{font-size:clamp(20px,2vw,26px);color:#0f2347;margin:44px 0 14px;padding-left:
 <script>
 const COPIES = [{"id": "adopt-1", "tag": "採用候補①｜扉の向こう × 自分の目指す階", "badge": "本命案①・パターンAに実装", "main_lines": ["扉の向こうに、", "自分の目指す階がある。"], "sub": "未経験から始める、エレベーターのリフォーム。経験があっても、なくても、ここから始まる新しい日常。", "note": "エレベーターの扉を開く高揚感に「自分の目指す階」を重ね、上昇志向を押しつけずに一人ひとりの前向きな一歩を応援するキャッチコピーです。"}, {"id": "adopt-2", "tag": "採用候補②｜人を運ぶ仕事 × 自分の目指す階", "badge": "本命案②・パターンBに実装", "main_lines": ["人を運ぶ仕事で、", "自分の目指す階へ。"], "sub": "「稼ぐ」も「手に職」も、ゴールは人それぞれ。急成長中のエレベーター・リフォーム専門チーム。", "note": "好評だった「人を〜、自分は〜」の心地よいリズムを活かしつつ、「上へ」を「自分の目指す階へ」とすることで、稼ぎたい方にも手に職をつけたい方にも響く表現に仕上げています。"}, {"id": "orig-1", "tag": "比較用｜ご好評いただいた既存案", "badge": "そのまま嵌め版に実装", "main_lines": ["人を上へ。", "自分は、もっと上へ。"], "sub": "エレベーターをつくる仕事で、自分の可能性も引き上げる。急成長中のREIZで、未経験・経験者ともに仲間を募集中です。", "note": "前回ご好評いただいた言葉の勢いをそのまま活かした比較用ページです。採用候補2案との印象の違いを実際の画面で見比べていただけます。"}, {"id": "ref-1", "tag": "参考案｜リフォーム × 新しい毎日", "badge": "参考案", "main_lines": ["エレベーターを新しくする。", "自分の毎日も、新しくなる。"], "sub": "未経験から始める「エレベーターのリフォーム」。急成長中のREIZで、手に職をつける新しいスタートを。", "note": "仕事の本質である「リフォーム（新しく生まれ変わらせる）」と求職者の前向きな変化をまっすぐ重ねた一文です。"}, {"id": "ref-2", "tag": "参考案｜暮らしと安心感", "badge": "参考案", "main_lines": ["人を運ぶ仕事が、", "自分の暮らしも運んでくれる。"], "sub": "急成長中のエレベーター・リフォーム専門チーム。未経験歓迎、2人1組・直行直帰で、無理なく手に職を。", "note": "確かな技術と安定した暮らしの両立を穏やかに伝える表現です。"}, {"id": "ref-3", "tag": "参考案｜2人1組・働きやすさ", "badge": "参考案", "main_lines": ["2人1組で、街のエレベーターを新しく。"], "sub": "未経験から現場で学べる「エレベーターのリフォーム」。急成長中のREIZで、自分のペースで技術を磨く。", "note": "仕事内容と安心感（2人1組）を飾らずストレートに伝える表現です。"}];
 const h3 = document.getElementById("simH3");
-const sub = document.getElementById("simSub");
 const note = document.getElementById("simNote");
 const btns = document.querySelectorAll(".copy-btn");
 btns.forEach(btn => {
   btn.addEventListener("click", () => {
     const c = COPIES[Number(btn.dataset.idx)];
     h3.innerHTML = c.main_lines.join("<br>");
-    sub.textContent = c.sub;
     note.innerHTML = "<strong>" + c.tag + "：</strong>" + c.note;
     btns.forEach(b => b.classList.remove("is-active"));
     btn.classList.add("is-active");

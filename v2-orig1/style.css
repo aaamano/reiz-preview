@@ -338,10 +338,74 @@ header nav em{display:none}
   flex-shrink:0;
 }
 
-/* Quick Highlights Strip */
+/* Top Newsline (directly below Hero, p1 style) */
+.newsline-top{
+  width:min(88%,1220px);
+  margin:24px auto 0;
+  display:flex;
+  align-items:center;
+  gap:28px;
+  padding:22px 4px;
+  border-bottom:1px solid var(--line);
+}
+.newsline-top em{
+  margin:0;
+  padding-right:26px;
+  border-right:1px solid var(--line);
+  font-size:15px;
+}
+.newsline-top time{font:700 14px var(--en);color:var(--muted)}
+.newsline-top b{margin-left:auto;color:var(--a);font-size:20px}
+
+/* ABOUT REIZ 2-column intro (p1 style in v2 polish) */
+.about-split{
+  display:grid;
+  grid-template-columns:1fr 1.05fr;
+  gap:6%;
+  align-items:start;
+}
+.about-split h2{
+  font-size:clamp(26px,2.4vw,38px);
+  line-height:1.58;
+}
+.about-split .about-body p{
+  font-size:15.5px;
+  line-height:1.95;
+  color:var(--ink);
+  margin-bottom:26px;
+}
+
+/* PROCESS 01-06 horizontal divider strip (p1 style in v2 polish) */
+.process-bar{
+  list-style:none;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  margin-top:38px;
+}
+.process-bar li{
+  text-align:center;
+  padding:22px 8px;
+  border-left:1px solid var(--line);
+  font-weight:700;
+  font-size:15px;
+  color:var(--navy-deep);
+}
+.process-bar li:last-child{border-right:1px solid var(--line)}
+.process-bar li em{
+  font-size:23px;
+  margin-bottom:10px;
+  letter-spacing:.06em;
+}
+.process-subnote{
+  margin-top:22px;
+  font-size:13.5px;
+  color:var(--muted);
+}
+
+/* Compact 4-point Recruit strip inside Recruit section */
 .quick-strip{
-  width:min(88%,1240px);
-  margin:22px auto 0;
+  margin:28px 0 0;
   display:grid;
   grid-template-columns:repeat(4,1fr);
   gap:14px;
@@ -350,7 +414,7 @@ header nav em{display:none}
   background:#fff;
   border:1.5px solid var(--line);
   border-radius:16px;
-  padding:18px 18px 16px;
+  padding:16px 16px 15px;
   display:flex;
   flex-direction:column;
   gap:4px;
@@ -371,7 +435,7 @@ header nav em{display:none}
   letter-spacing:.06em;
 }
 .quick-item strong{
-  font-size:19px;
+  font-size:17.5px;
   font-weight:900;
   color:var(--navy-deep);
   line-height:1.35;
@@ -380,6 +444,41 @@ header nav em{display:none}
   font-size:12.5px;
   color:var(--muted);
   line-height:1.55;
+}
+
+/* Recruit Band (second half of Top Page) */
+.recruit-band{
+  background:var(--bg);
+  border-radius:28px;
+}
+.recruit-kicker-row{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:12px;
+}
+.recruit-kicker-row em{margin:0}
+.recruit-growth-tag{
+  display:inline-block;
+  background:var(--yellow);
+  color:var(--navy-deep);
+  font-weight:900;
+  font-size:12px;
+  padding:3px 12px;
+  border-radius:999px;
+}
+
+/* Compact Career Steps Band */
+.step-section.is-compact .wrap{padding:56px 0}
+.step-section.is-compact .section-head{margin-bottom:24px}
+.step-section.is-compact .career-steps{margin-top:22px}
+.recruit-band .voice-chip{
+  background:#fff;
+  box-shadow:0 4px 12px rgba(10,36,80,.05);
+}
+.step-section.is-compact .career-steps strong{
+  font-size:14.5px;
 }
 
 /* Common Layout */
@@ -670,15 +769,21 @@ h2{
 .area-box{
   background:var(--bg);
   border-radius:24px;
-  padding:48px 52px;
+  padding:54px 6%;
   display:grid;
-  grid-template-columns:1.2fr .8fr;
-  gap:40px;
+  grid-template-columns:1.15fr .85fr;
+  gap:44px;
   align-items:center;
+}
+.area-box .area-sub{
+  font-size:21px;
+  font-weight:900;
+  color:var(--navy-deep);
+  margin-top:16px;
 }
 .area-box img{
   width:100%;
-  max-height:260px;
+  max-height:290px;
   object-fit:contain;
 }
 .area-links{
@@ -1036,6 +1141,9 @@ body.vb .scene-cards.vb-editorial .scene-card:first-child .card-txt{
     width:100%;
   }
   .banner{padding:64px 6% 52px}
+  .about-split{grid-template-columns:1fr;gap:22px}
+  .process-bar{grid-template-columns:repeat(3,1fr);gap:10px}
+  .process-bar li,.process-bar li:last-child{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:16px 8px}
   .quick-strip{grid-template-columns:repeat(2,1fr)}
   .reform-banner{grid-template-columns:1fr;gap:20px}
   .scene-cards,body.vb .scene-cards.vb-editorial{grid-template-columns:1fr}
@@ -1077,8 +1185,10 @@ body.vb .scene-cards.vb-editorial .scene-card:first-child .card-txt{
   .reform-facts{grid-template-columns:1fr}
   .merit-grid,.career-steps,.voice-chips{grid-template-columns:1fr}
   .area-box{padding:28px 20px}
-  .newsline{width:92%;flex-wrap:wrap;gap:8px 14px;padding:18px}
-  .newsline em{border:0;padding:0}
+  .newsline,.newsline-top{width:92%;flex-wrap:wrap;gap:8px 14px;padding:16px 4px}
+  .newsline em,.newsline-top em{border:0;padding:0}
+  .process-bar{grid-template-columns:repeat(2,1fr)}
+  .recruit-band{border-radius:20px}
   aside{padding:36px 22px;border-radius:20px}
   aside .phone-box{border:0;padding:0}
   aside .phone{font-size:24px}

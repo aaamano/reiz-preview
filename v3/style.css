@@ -43,7 +43,6 @@ em{
   margin-bottom:12px;
 }
 
-/* Image disclaimer caption */
 .img-note{
   font-size:11px;
   line-height:1.5;
@@ -66,7 +65,6 @@ em{
   margin-top:7px;
 }
 
-/* Pending status badge */
 .pending-badge{
   display:inline-flex;
   align-items:center;
@@ -97,7 +95,6 @@ em{
   letter-spacing:.06em;
 }
 
-/* Header */
 header{
   position:absolute;
   inset:14px 14px auto;
@@ -208,7 +205,6 @@ header nav a.is-partner{
 }
 header nav em{display:none}
 
-/* Hero (v2-2 geometry preserved) */
 .hero{
   min-height:clamp(680px,calc(100vh - 28px),920px);
   position:relative;
@@ -300,7 +296,6 @@ header nav em{display:none}
   box-shadow:none;
 }
 
-/* Bottom-left REIZ brand card */
 .hero-brand-card{
   position:absolute;
   left:28px;
@@ -371,7 +366,6 @@ header nav em{display:none}
   flex-shrink:0;
 }
 
-/* Top Newsline */
 .newsline-top{
   width:min(88%,1220px);
   margin:14px auto 0;
@@ -390,7 +384,6 @@ header nav em{display:none}
 .newsline-top time{font:700 14px var(--en);color:var(--muted)}
 .newsline-top b{margin-left:auto;color:var(--a);font-size:20px}
 
-/* 3-Way Gateway (社員採用 / 協力業者募集 / 事業案内) */
 .gateway-wrap{
   width:min(88%,1220px);
   margin:30px auto 0;
@@ -457,7 +450,6 @@ header nav em{display:none}
   flex-shrink:0;
 }
 
-/* ABOUT REIZ */
 .about-split{
   display:grid;
   grid-template-columns:1fr 1.05fr;
@@ -475,7 +467,6 @@ header nav em{display:none}
   margin-bottom:24px;
 }
 
-/* Numbers Section (数字で見るREIZ) */
 .numbers-section{
   background:var(--bg);
   border-radius:26px;
@@ -557,7 +548,6 @@ header nav em{display:none}
   border-radius:6px;
 }
 
-/* 3 Strengths Grid */
 .strengths-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -590,7 +580,6 @@ header nav em{display:none}
   line-height:1.78;
 }
 
-/* Growth Chart Placeholder Frame (no fake bars or lines) */
 .chart-frame{
   margin-top:20px;
   background:#fff;
@@ -734,16 +723,20 @@ header nav em{display:none}
   color:var(--navy);
   white-space:nowrap;
 }
+.nowrap{white-space:nowrap}
 .chart-sp-track{
   position:relative;
   height:18px;
   background:#eef4f8;
   border-radius:6px;
   overflow:hidden;
+  display:flex;
+  align-items:center;
 }
 .chart-sp-bar{
   height:100%;
   border-radius:6px;
+  flex-shrink:0;
 }
 .chart-sp-bar.b-actual{background:#133b6e}
 .chart-sp-bar.b-estimate9{
@@ -752,12 +745,19 @@ header nav em{display:none}
 }
 .chart-sp-bar.b-estimate10_open{
   border-radius:6px 0 0 6px;
-  background:linear-gradient(90deg,#6b9ec4 0%,#7baed2 72%,rgba(123,174,210,0) 100%);
-  border-top:1.5px dashed #19567a;
-  border-bottom:1.5px dashed #19567a;
-  border-left:1.5px dashed #19567a;
-  border-right:none;
-  position:relative;
+  background:#76a5cb;
+  border:1.5px solid #19567a;
+  border-right:2px dashed #19567a;
+}
+.chart-sp-over-arrow{
+  display:inline-flex;
+  align-items:center;
+  margin-left:5px;
+  font-size:11px;
+  font-weight:900;
+  color:#19567a;
+  white-space:nowrap;
+  line-height:1;
 }
 .chart-sp-bar.b-plan{
   background:#eaf4fb;
@@ -770,7 +770,6 @@ header nav em{display:none}
   font-weight:700;
 }
 
-/* Philosophy & Vision Section */
 .vision-panel{
   background:linear-gradient(135deg,#132638,#19456b);
   color:#fff;
@@ -851,7 +850,6 @@ header nav em{display:none}
 }
 
 .sp-only{display:none}
-/* Mobile Hamburger Button & Slide-in Drawer */
 .nav-toggle{
   display:none;
   align-items:center;
@@ -978,12 +976,10 @@ header nav em{display:none}
 .sp-drawer-tel small{font-size:11px;color:var(--a)}
 body.nav-open{overflow:hidden}
 
-/* Mobile Sticky Bottom CTA Bar (hidden on desktop) */
 .sp-sticky-cta{
   display:none;
 }
 
-/* PROCESS 01-06 Structured Timeline */
 .process-timeline{
   list-style:none;
   padding:0;
@@ -1031,7 +1027,6 @@ body.nav-open{overflow:hidden}
   color:var(--muted);
 }
 
-/* 4-point Recruit strip */
 .quick-strip{
   margin:28px 0 0;
   display:grid;
@@ -1074,7 +1069,6 @@ body.nav-open{overflow:hidden}
   line-height:1.55;
 }
 
-/* Recruit Band */
 .recruit-band{
   background:var(--bg);
   border-radius:28px;
@@ -1097,7 +1091,6 @@ body.nav-open{overflow:hidden}
   border-radius:999px;
 }
 
-/* Partner Callout Band on Top Page */
 .partner-band{
   background:#fff;
   border:2px solid var(--navy);
@@ -1134,7 +1127,6 @@ body.nav-open{overflow:hidden}
   align-items:flex-end;
 }
 
-/* Common Layout */
 .wrap{
   width:min(88%,1220px);
   margin:auto;
@@ -1156,7 +1148,6 @@ h2{
   line-height:1.9;
 }
 
-/* Reform Section & Scene Cards */
 .reform-section{
   background:var(--bg);
   border-radius:28px;
@@ -1232,7 +1223,6 @@ h2{
   text-align:center;
 }
 
-/* Career Step Timeline */
 .step-section{
   background:linear-gradient(135deg,#13283c,#1a4b6b);
   color:#fff;
@@ -1285,7 +1275,6 @@ h2{
   color:rgba(255,255,255,.78);
 }
 
-/* Recruit Feature Split */
 .jobs-split{
   display:grid;
   grid-template-columns:1fr 1.05fr;
@@ -1323,7 +1312,6 @@ h2{
   display:block;
 }
 
-/* Area Box */
 .area-box{
   background:var(--bg);
   border-radius:24px;
@@ -1351,7 +1339,6 @@ h2{
   margin-top:22px;
 }
 
-/* Newsline */
 .newsline{
   width:min(88%,1220px);
   margin:0 auto 40px;
@@ -1372,7 +1359,6 @@ h2{
 .newsline time{font:700 14px var(--en);color:var(--muted)}
 .newsline b{margin-left:auto;color:var(--a);font-size:20px}
 
-/* Regional Tabs on Recruit Page */
 .region-tabs{
   display:flex;
   flex-wrap:wrap;
@@ -1431,7 +1417,6 @@ h2{
   color:#5b4a00;
 }
 
-/* Partner Page Callout Box on Recruit Page */
 .partner-link-box{
   margin-top:44px;
   background:var(--bg);
@@ -1457,7 +1442,6 @@ h2{
   color:var(--muted);
 }
 
-/* Bottom Contact / Recruit CTA */
 aside{
   background:var(--navy-deep);
   color:#fff;
@@ -1505,7 +1489,6 @@ aside .aside-btns{
 }
 aside .btn{min-width:176px;height:48px;padding:0 18px;font-size:13.5px}
 
-/* Footer */
 footer{
   width:min(92%,1240px);
   margin:36px auto 12px;
@@ -1546,7 +1529,6 @@ footer small{
   font-family:var(--en);
 }
 
-/* Subpages */
 .banner{
   isolation:isolate;
   position:relative;
@@ -1654,7 +1636,6 @@ button.submit-btn{
   color:#5b4a00;
 }
 
-/* Responsive: Tablet & Mobile */
 @media(max-width:1180px){
   header{
     position:relative;
@@ -1776,7 +1757,6 @@ button.submit-btn{
     background:linear-gradient(180deg,rgba(10,28,60,.18) 0%,rgba(10,28,60,.52) 38%,rgba(10,28,60,.78) 100%);
   }
   .banner{padding:116px 6% 44px}
-  /* Mobile Sticky Bottom Bar */
   .sp-sticky-cta{
     display:grid;
     grid-template-columns:1fr 1.15fr;
@@ -1878,6 +1858,7 @@ button.submit-btn{
   .gateway-wrap{width:92%;margin-top:20px}
   .gateway-card{padding:16px 16px}
   .gateway-card strong{font-size:16px}
+  .gateway-card span.gw-desc{font-size:11.5px;letter-spacing:.01em}
   .metrics-grid{grid-template-columns:1fr}
   .metric-card{padding:18px 16px}
   .chart-frame{padding:18px 14px}
@@ -1899,7 +1880,6 @@ button.submit-btn{
   .partner-band .btn{width:100%}
   .newsline,.newsline-top{width:92%;flex-wrap:wrap;gap:8px 14px;padding:16px 4px}
   .newsline em,.newsline-top em{border:0;padding:0}
-  /* SP Vertical Step Timeline */
   .process-timeline{
     grid-template-columns:1fr;
     gap:14px;
@@ -1954,7 +1934,6 @@ button.submit-btn{
   aside .phone{font-size:23px}
   aside .aside-right,aside .aside-btns{width:100%}
   aside .btn{width:100%}
-  /* SP Footer: Un-carded centered logo + centered address & links */
   footer{
     width:94%;
     padding:34px 4% 20px;
